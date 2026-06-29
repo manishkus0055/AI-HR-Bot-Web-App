@@ -1,0 +1,26 @@
+# CHATBOTWEBAPP/.gitignore
+
+# Development Secrets and Environment Files
+.env
+.env.local
+.env.*
+
+# Python Cache & Build Artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Embedded Application Databases (Ensures test data isn't pushed)
+*.db
+*.sqlite3
+
+# IDE and System Configuration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
