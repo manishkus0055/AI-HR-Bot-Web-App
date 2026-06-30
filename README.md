@@ -1,6 +1,9 @@
-# Enterprise HR Core Copilot (Simulation Platform)
+# HR Copilot (Simulation Platform)
 
 🚀 **Project Status: Beta Architecture Showcase**
+
+https://hr-copilot-bot.onrender.com/
+
 
 An intelligent, context-aware HR Leave Workflow Orchestrator built using a decoupled client-server architecture. This platform uses structural Natural Language Understanding (NLU) logic pipelines to parse conversational intentions into formal, ACID-compliant relational transactional states.
 
